@@ -304,7 +304,7 @@ strong { color: var(--ink); }
 /* ---------- hero ---------- */
 
 .hero { padding-top: 76px; text-align: center; }
-.hero .kicker { justify-content: center; margin-bottom: 26px; }
+.hero .kicker { justify-content: center; margin-bottom: 26px; text-align: center; }
 .hero h1 {
   padding-left: 0.06em;
   font-size: clamp(64px, 15vw, 136px);
